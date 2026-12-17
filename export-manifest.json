@@ -1,5 +1,5 @@
 {
-  "content_sha256": "ea023ba64fe79ced88471354b243d134a2972e2f5638d982a3d93edceaaece00",
+  "content_sha256": "6388487ccfdbeeb4d6b6e7e6cc1b2794f5f62d55d2c71bd65e3cf2464dce9972",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "03d9fd1b72da31be7d2b225feab452713f561fa14f66e4384859554a831ef87f",
+      "sha256": "9d73e94c66f60d5f02ef7ceba14bfe6b5ef210461500aadebdfc32af4084fa87",
       "source_blob": null
     },
     {
@@ -128,76 +128,76 @@
       "source_blob": "a0759b07addeadadb12dcd2132878d821dc448d0"
     },
     {
-      "bytes": 694016,
+      "bytes": 693822,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "c697e06c34b6f47a98a8a80df8fcd3afe9a9d29004334cf810394ed0f7d2c564",
-      "source_blob": "97c4664843d8bd56cf4235e20290a25c12849aaa"
+      "sha256": "18ba8f2a3f9d5b6ad853ab39408ed95efced02ab9027aa25fa73943f15d22425",
+      "source_blob": "f76b5da5b23e45abdbb60eee51794c898247fdd7"
     },
     {
-      "bytes": 14562,
+      "bytes": 14759,
       "mode": "100644",
       "path": "visual_proof/guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "6333a8f33f1e233380ac352aaaaa236dbf460fb75fb1646ad9c3656194989ba8",
-      "source_blob": "f265d146aa2a92c77e291e179d2272d718a07d72"
+      "sha256": "c94bef4ed5a42dc6ba1c2daa74cc2b7b38c3bb527f8382df10f60beb7965804b",
+      "source_blob": "ae8dd52aa906b86d215626f55920ca5c465ebf52"
     },
     {
-      "bytes": 143958,
+      "bytes": 150139,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "c45226cb46e36d0ea3dd5c3ed73e62ce5600bac96560c866257f3433ad7e837e",
-      "source_blob": "b22df5b22bdb3edc89adeef0f9c729bbea6f8100"
+      "sha256": "467cfbae9fba204b3591fe1a3a78d603093a59fd90967ecf075e602c1176ef52",
+      "source_blob": "7186fcf52e425b1c53e69827d2d607eb9ad1c09f"
     },
     {
-      "bytes": 212355,
+      "bytes": 220558,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "b04b478f6b165dfabc7b74111e100b5f8e84382a975035a7a02aa24973450d8f",
-      "source_blob": "6d448455dcc5a227d83c046f8f3228b69448aaa5"
+      "sha256": "744bbf4a871eff5796ed9b60ff543dea872db693ee4ce03b84aacfc0b2b8e895",
+      "source_blob": "3a031e1a9e4ab5dbaadcde6cea159bc604cdc09b"
     },
     {
-      "bytes": 193886,
+      "bytes": 196215,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "7741998b5dad7d44c33ca1905ac9cb645d0695e088a24bc6e447f57d4b470c75",
-      "source_blob": "e099864911b6510f8be66cad4d9db4f981853449"
+      "sha256": "4eee45e6404458fa7c747ff48315839279c86f1d0427cfc61f61c785bfb404eb",
+      "source_blob": "2c7371bfdef8608ecd6810ddb551a98e5f9f38b9"
     },
     {
-      "bytes": 240042,
+      "bytes": 245414,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "211ac6a87312e7c2846b6d76c56997c077f90fd53b2c95efa11d4a36ca9cbd9b",
-      "source_blob": "eb84bd6a8e6af40b50bbde4d975f233695e39aac"
+      "sha256": "2365000011f66ec53368fa7ee50ad5192626baed1d1602918eaf0472d8f16506",
+      "source_blob": "d1589e08849ee3f65592c9d3d63bb892cf706df2"
     },
     {
-      "bytes": 247947,
+      "bytes": 249678,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "ffd099e643930a9920b274ae9ec2208f193673333cb7b4f7bf5bf41055cb1624",
-      "source_blob": "3be058c79f68103adbd6caf1450f92ab6bc5df17"
+      "sha256": "e47503d3c305d39d78a053614cb3997846ce134bf11791604c510dc961774345",
+      "source_blob": "3ed59791e89e0d11a72ea2e5534a34bd40735167"
     },
     {
-      "bytes": 263304,
+      "bytes": 265387,
       "mode": "100644",
       "path": "visual_proof/pages/page-6.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "cb4090b93915fa22a563fef9f0e93e86cef86a2a2501babf3e5619ec7ff6daef",
-      "source_blob": "02c8d489cb28533f6883f80191ede2d828a124f7"
+      "sha256": "cc80b5cf695c98e22e35682b26bdb04803de83a398641359950af5c22f05efd4",
+      "source_blob": "f12323a127693cf376a58046dd23b59c45f7b608"
     }
   ],
   "github": "tavisrudd/cycle-power-cusps",
