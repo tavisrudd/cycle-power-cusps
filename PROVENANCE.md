@@ -1,7 +1,7 @@
 # Export provenance
 
 - Public repository: `https://github.com/tavisrudd/cycle-power-cusps`
-- Exported-content SHA-256: `bdf3f7c93abbdc5664120b6bf6fd86504b5515457d359c0cdec5fffed4ffa2ef`
+- Exported-content SHA-256: `c9d68f3bc698e92ae37b40b609c228ad4c073d1775e8d0da98a11e8e8926a114`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes are recorded in `export-manifest.json`; the public Git commit is the repository's own `git rev-parse HEAD`.
-- Private source-authority and exporter-registry identifiers are deliberately not part of this public provenance record.
+not part of this public provenance record.
