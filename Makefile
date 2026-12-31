@@ -4,8 +4,9 @@ export TZ := UTC
 SHELL := /bin/bash
 .PHONY: check update typeset
 
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
 check update:
-	nix develop 'path:.#manuscript-pdf' --command $(MAKE) typeset ACTION=$@
+	nix develop 'path:./toolchain#manuscript-pdf' --command $(MAKE) typeset ACTION=$@
 
 typeset:
 	@set -eu; tmp=$$(mktemp -d); trap 'rm -rf "$$tmp"' EXIT; \
@@ -22,4 +23,4 @@ typeset:
 .PHONY: guide-check guide-update
 check: guide-check
 guide-check guide-update:
-	nix develop 'path:.#manuscript-pdf' --command bash visual_proof/build.sh $@
+	nix develop 'path:./toolchain#manuscript-pdf' --command bash visual_proof/build.sh $@
