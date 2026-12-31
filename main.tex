@@ -22,8 +22,9 @@ and right have respective powers \(1-2/a\) and \(1+2/a\), with explicit
 positive magnitudes. The two powers come from the displacement of one
 progression of zeros in the exact formula for theta. On the circle with
 closed adjacency radius \(c/a\), we determine the optimal finite sampling
-error. The best value eventually stays constant for exactly \(a\)
-consecutive sample sizes at a time.
+error. For every budget \(m\ge 2a-1\), the best value is attained by a
+regular grid and stays constant for exactly \(a\) consecutive sample sizes
+at a time.
 \end{abstract}
 
 \section{Two slopes at one ratio}\label{sec:slopes}\ReaderFocus{thm:cusp}
@@ -60,13 +61,13 @@ circumference one join distinct points at distance \emph{at most} \(c/a\).
 Write \(\Delta_m\) for \(T(a/c)\) minus the largest theta of a graph
 induced by at most \(m\) points.
 \begin{theorem}[Optimal sampling asymptotics]\label{thm:sample}\uses{thm:cusp}
-With \(a,c\) as in Theorem~\ref{thm:cusp}, for all sufficiently large \(m\), an optimal sample consists of \(p\)
-equally spaced points, where \(p\le m\) is largest with \(cp\equiv-1\pmod a\).
-With \(s=1-2/a\),
+With \(a,c\) as in Theorem~\ref{thm:cusp}, for every integer \(m\ge 2a-1\), an optimal sample consists of \(p\)
+equally spaced points, where \(p\le m\) is largest with \(cp\equiv-1\pmod a\),
+and successive strict improvements occur at exact \(a\)-point intervals.
+With \(s=1-2/a\), as \(m\to\infty\),
 \[
  \Delta_m=|C_{-1/a}|(a/p)^s(1+O_{a,c}(p^{-2})).
 \]
-Successive strict improvements eventually occur exactly \(a\) points apart.
 \end{theorem}\uses{lem:sample, thm:farey}\ReaderPlate{5}\ReaderInteractive{budget}
 
 The obstacle in taking limits is that the number of factors in \(P\)
@@ -138,7 +139,7 @@ For every integer \(N\ge0\),
  T(p/b)-T(a/c)=aB D^{-s}\sum_{k=0}^N d_k(\delta)D^{-2k}
                   +O_{a,c,N}(D^{-s-2N-2}),
 \]
-where \(aB d_0=C_\delta\) and
+where \(aB d_0=C_\delta\), each normalized coefficient \(d_k(\delta)/d_0(\delta)\) depends only on \(\delta=\sigma/a\) (and not on \(c\)), and
 \(\displaystyle d_1/d_0=\pi^2\delta s(s+1)(2s+1)/(36(s+2))\).
 \end{theorem}\ReaderPlate{2}
 \begin{proof}[Deduction of Theorem~\ref{thm:cusp}]
@@ -147,6 +148,7 @@ The possible \(b\)'s form a progression of step \(c\), so consecutive
 distances differ by \(O_c(x_b^2)\). The leading powers at the two
 ends of such a gap differ by \(O_{a,c}(x_b^{s+1})\).
 Monotonicity now gives the result from \(N=0\).
+In particular, since \(\sigma C_\delta>0\) at every reduced rational \(a/c>2\), \(T\) is strictly increasing on \([2,\infty)\): for \(2\le r_1<r_2\), choose a rational \(r\in(r_1,r_2)\) and small \(x>0\) with \(r_1\le r-x<r<r+x\le r_2\), giving \(T(r_1)\le T(r-x)<T(r)<T(r+x)\le T(r_2)\).
 \end{proof}
 
 \ReaderScope{proof-thm:farey}{Proof}%
@@ -307,7 +309,8 @@ and rapid decay outside give the claimed expansion with
 The remainder through \(\ell=N-j\) is bounded by a constant times
 \(D^{-s-2(N-j)-2}\) before the exterior factor \(D^{-2j}\),
 since every required absolute Fourier moment is finite. This formula
-is independent of the cutoff by uniqueness of asymptotic coefficients.
+is independent of the cutoff by uniqueness of asymptotic coefficients,
+and depends only on \(\delta\) because \(b_m\), \(E_j\), \(f_j\), and \(h_\ell\) depend only on \(\delta\).
 
 \subsection{The constants}\label{sec:constants}\ReaderPartOf{thm:farey}
 For an even smooth compactly supported \(f\) define \(T_\lambda(f)\)
@@ -385,16 +388,11 @@ Order the sample points once around the circle. If there are no nonedges the res
 Feasibility is equivalent to absence of positive cycles. Necessity follows by summation. Conversely take maximal weights of paths from a new source with a zero edge to each vertex, attained on simple paths after erasing nonpositive cycles. The greatest feasible \(t\) is the minimum of the ratios of the number of wraps to the number of nonedge steps on simple cycles with at least one such step. These cycles exist by a nonedge and its reverse. Thus the greatest \(t\) has form \(b/p>1/r\), with \(p\le m\) and \(b/p\le1/2\). Taking the maximal paths at that \(t\) gives coordinates in \(p^{-1}\mathbb Z\). Reducing modulo one preserves nonedges at separation at least \(b/p\). This gives a cohomomorphism to \(E_{p/b}\), then to \(E_{u_m(r)}\) by rounding. The reverse assertion follows by sampling equally spaced points in number equal to the reduced numerator of \(u_m(r)\). For this numerator \(p\) the denominator is the smallest integer strictly greater than \(p/r\), exactly the closed graph convention. A reduction of the fraction, if necessary, preserves this minimality.
 \end{proof}
 \begin{proof}[Proof of Theorem~\ref{thm:sample}]
-At a fixed reduced \(r=a/c>2\), take \(p\) maximal with \(p\le m,\ cp=-1\bmod a\), and \(b=(cp+1)/a\). For large \(m\), \(p=m+O_a(1)\), and \(p/b=u_m(r)\). Indeed put \(l=ab'-cp'\ge1\) for any rival \(p'/b'\). Its gap from \(r\) is \(al/[c(cp'+l)]\). For \(l\ge2\), \(lp\ge p'\) for large \(m\), so it is no better. For \(l=1\) maximality of \(p\) suffices.
- Apply Theorem~\ref{thm:farey} with \(D=p/a\).
-When the optimal numerator increases from \(p-a\) to \(p\), the deficit
-falls by
-\[
- |C_{-1/a}|s a^{s+1}p^{-s-1}(1+O_{a,c}(p^{-1})).
-\]
-This is eventually positive. Between such increases the same fraction
-remains optimal.
+At a fixed reduced \(r=a/c>2\) and any \(m\ge 2a-1\), take \(p\) maximal with \(p\le m,\ cp\equiv-1\pmod a\), and \(b=(cp+1)/a\). Then \(p\ge m-a+1\ge a\ge 3\), so \((a-2c)p\ge 3>2\) and hence \(p/b>2\). We claim \(p/b=u_m(r)\). Indeed put \(l=ab'-cp'\ge1\) for any rival \(p'/b'<a/c\) with \(p'\le m\). Its gap from \(r\) is \(al/[c(cp'+l)]\), which exceeds \(a/[c(cp+1)]\) if and only if \(p'<lp\). For \(l\ge2\), \(lp\ge 2p\ge 2(m-a+1)>m\ge p'\) because \(m\ge 2a-1\); for \(l=1\), maximality of \(p\) suffices.
+By Lemma~\ref{lem:sample} and strict monotonicity of \(T\), the \(p\)-point regular grid is optimal for every \(m\ge 2a-1\), and successive strict improvements occur precisely when \(p\) increases by \(a\).
+Applying Theorem~\ref{thm:farey} with \(D=p/a\) gives the asymptotic formula for \(\Delta_m\), with each step reducing the deficit by \(|C_{-1/a}|s a^{s+1}p^{-s-1}(1+O_{a,c}(p^{-1}))\).
 \end{proof}
+By Lemma~\ref{lem:sample}, the same \(p\)-point regular grid is optimal for every cohomomorphism-monotone graph parameter whenever \(m\ge 2a-1\). In particular, at every rational \(a/c>2\) where Shannon capacity equals Lov\'asz theta (including all integers \(a\ge 3\) and \(5/2\)), the \(m\)-point closed-circle sampling deficit of Shannon capacity is at least \(\Delta_m=|C_{-1/a}|(a/p)^{1-2/a}(1+O_{a,c}(p^{-2}))\).
 Thus error at most \(\epsilon\) requires a minimum of
 \(a(|C_{-1/a}|/\epsilon)^{1/s}+O_{a,c}(1)\) points. For strict adjacency
 the regular \(a\)-grid already attains the limit. Indeed the entire
@@ -464,7 +462,9 @@ Indeed along shifts of size at most \(1/2\) each derivative of the logarithm in 
 \end{proof}
 The accumulation values of \((A(h)-h)/h^3\) as \(h\downarrow0\)
 therefore fill \([0,\max D_0]\). Each phase can be held fixed while
-\(1/h\) tends to infinity. This absolute estimate leaves open how
+\(1/h\) tends to infinity. Expanding \(\{u\}(1-\{u\})=\frac16-\frac{1}{\pi^2}\sum_{\ell\ge1}\frac{\cos(2\pi\ell u)}{\ell^2}\) gives the divisor Fourier series
+\(D_0(t)=\frac{2}{\pi^2}\sum_{m\ge1}\frac{d(m)}{m^2}(1-\cos(2\pi mt))\),
+with mean \(\int_0^1 D_0(t)\,dt=\pi^2/18\) and midpoint \(D_0(1/2)=\pi^2/16\). Since \(V(u)\le 1/4\), we also have \(D_0(t)\le\frac12\sum_{n\ge1}n^{-2}=\pi^2/12\), so \(\pi^2/16\le\limsup_{h\downarrow0}(A(h)-h)/h^3\le\pi^2/12\). This absolute estimate leaves open how
 the local cusp estimates behave when the base rational varies.
 
 \input{disclosure}

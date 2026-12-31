@@ -6,7 +6,7 @@ Tavis Rudd · December 2026
 
 [Read the paper](https://tavisrudd.github.io/cycle-power-cusps/main.pdf) · [Source](main.tex) · [Visual guide](https://tavisrudd.github.io/cycle-power-cusps/visual_proof/guide.pdf)
 
-Join two distinct vertices of a cycle of length $p$ when their cyclic distance is less than $b$. We prove that the Lovász number, as a function of $p/b$, has a vertical left tangent and a horizontal right tangent at every reduced rational $a/c>2$. The changes from the left and right have respective powers $1-2/a$ and $1+2/a$, with explicit positive magnitudes. The two powers come from the displacement of one progression of zeros in the exact formula for theta. On the circle with closed adjacency radius $c/a$, we determine the optimal finite sampling error. The best value eventually stays constant for exactly $a$ consecutive sample sizes at a time.
+Join two distinct vertices of a cycle of length $p$ when their cyclic distance is less than $b$. We prove that the Lovász number, as a function of $p/b$, has a vertical left tangent and a horizontal right tangent at every reduced rational $a/c>2$. The changes from the left and right have respective powers $1-2/a$ and $1+2/a$, with explicit positive magnitudes. The two powers come from the displacement of one progression of zeros in the exact formula for theta. On the circle with closed adjacency radius $c/a$, we determine the optimal finite sampling error. For every budget $m\ge 2a-1$, the best value is attained by a regular grid and stays constant for exactly $a$ consecutive sample sizes at a time.
 
 ## Visual companion
 
